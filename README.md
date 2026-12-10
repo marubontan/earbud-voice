@@ -28,3 +28,5 @@ With no secure device lock configured, version 1.6 can wake the screen and ask A
 ## License
 
 Earbud Voice is licensed under the [MIT License](LICENSE). The bundled Gradle wrapper is licensed under Apache 2.0.
+
+The [Android app license notices](app/src/main/assets/LICENSES.txt) are also available alongside the APK on the [v1.6 release page](https://github.com/marubontan/earbud-voice/releases/tag/v1.6).
