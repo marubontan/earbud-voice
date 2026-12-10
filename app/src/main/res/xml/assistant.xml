@@ -1,0 +1,6 @@
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:sessionService="io.github.chattrigger.SessionService"
+    android:recognitionService="io.github.chattrigger.RecognitionStub"
+    android:settingsActivity="io.github.chattrigger.MainActivity"
+    android:supportsLaunchVoiceAssistFromKeyguard="true"
+    android:supportsAssist="true" />

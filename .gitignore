@@ -1,0 +1,29 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.iml
+.codex-attachments/
+
+# Local notes, device captures, and build artifacts
+/README.local.md
+/dist/
+*.apk
+*.aab
+*.idsig
+*.log
+/captures/
+
+# Local credentials and signing material
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
