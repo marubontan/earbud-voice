@@ -24,3 +24,7 @@ With no secure device lock configured, version 1.6 can wake the screen and ask A
 ## Diagnostics and privacy
 
 **Last assistant trigger** and **Last button test** report when a request arrived, whether the lock screen was showing, and the launch outcome. Confirm a conversation started by speaking and listening for the reply. Earbud Voice stores this metadata locally and requests no microphone or internet permission. The ChatGPT app handles the conversation.
+
+## License
+
+Earbud Voice is licensed under the [MIT License](LICENSE). The bundled Gradle wrapper is licensed under Apache 2.0.
